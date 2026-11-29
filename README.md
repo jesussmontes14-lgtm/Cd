@@ -18,3 +18,5 @@ Meta, trabajando con Claude Code.
 - `proyectos/<producto>/` — oferta y avatar (`PRODUCTO.md`), voz (`VOZ.md`), piezas y métricas
   (`REGISTRO.md`) y lecciones (`APRENDIZAJES.md`).
 - `proyectos/_plantilla/` — base para un producto nuevo.
+- `.claude/agents/jhon.md` — agente Jhon: ecommerce y canal de mini novelas en Shorts.
+- `proyectos/canal-novelas/` — canal, series (36 capítulos), personajes usados y fuentes.

@@ -100,6 +100,13 @@ todas. Anota en APRENDIZAJES.md qué herramienta usa y qué prompts dieron buen 
 6. **Pantallas**: lo que muestra el producto (plataforma del curso, PDFs) se graba de la
    pantalla real. Una pantalla inventada por IA sería engañosa.
 
+## 8. Series con personajes fijos (canal de novelas)
+- Cada personaje tiene una hoja de referencia (frente, perfil, cuerpo entero, 2 expresiones)
+  generada una vez y guardada como "ingrediente"; su prompt base vive en la BIBLIA de la serie y
+  se pega literal en cada plano.
+- Ropa base fija por serie; los cambios de ropa se anotan en CONTINUIDAD.md.
+- Al cerrar una serie, sus personajes pasan a PERSONAJES-USADOS.md y no se reutilizan.
+
 ## Lecciones aprendidas
 <!-- La skill `aprender` añade aquí lo confirmado. Formato: - AAAA-MM-DD · lección · evidencia -->
 - 2026-11-22 · Alternativa a Flow: Kling 4.0 Flash (clips de 5 s 720p con voz y lip sync en español). Los créditos son limitados: generar primero en imagen y animar solo los fotogramas aprobados. · ecosistema del creador

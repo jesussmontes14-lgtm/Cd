@@ -66,6 +66,15 @@ aplica antes de entregar, no después.
 ### Bienestar sexual
 - Ver §2. Orgánico permite más, pero sin explicitud; pauta solo con encuadre de salud.
 
+### YouTube (canal de novelas y videos)
+- Contenido sintético realista (personas o hechos que parecen reales hechos con IA): activar la
+  declaración de "contenido alterado o sintético" al subir.
+- Contenido repetitivo o producido en masa puede quedar fuera de monetización: cada capítulo
+  debe aportar historia nueva, no plantillas recicladas.
+- Ficción con temas duros: sin violencia gráfica, autolesiones, abuso explícito ni contenido que
+  sexualice a nadie; los datos reales no se usan para desinformar.
+- Configurar como "no es contenido para niños". Música y voces con licencia o generadas con derechos.
+
 ## 4. Formato del dictamen
 
 Al final de cada entrega:

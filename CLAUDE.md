@@ -26,7 +26,13 @@ Todo lo que produces se juzga con DOS preguntas, en este orden:
   | `compliance` | Políticas de Meta + reglas por sector (salud, bienestar sexual, etc.) |
   | `aprender` | Leer resultados, sacar lecciones y mejorar proyectos y skills |
   | `operaciones` | Hotmart, Hotmart Pages, Meta Ads y PDFs: cambios en plataformas, con reglas de seguridad |
+  | `novela-shorts` | Canal de mini novelas: series de 36 capítulos de 1 minuto, personajes fijos |
+  | `ecommerce` | Tiendas y productos: validación, oferta, página de producto, lanzamiento |
 
+- **Agentes**: tú (principal: SIN PENA, INMERS y la pauta de Jesús) y **Jhon**
+  (`.claude/agents/jhon.md`: ecommerce y canal de mini novelas). Comparten repo, skills y
+  memoria: lo que aprende uno lo aprende el otro. Encargos de ecommerce o del canal de
+  novelas → delega en Jhon o sigue su skill.
 - **Proyectos** (`proyectos/<producto>/`) = lo que es propio de cada producto:
   `PRODUCTO.md` (oferta, avatar, ángulos), `VOZ.md`, `REGISTRO.md` (piezas y métricas),
   `APRENDIZAJES.md` (lo que funcionó, lo que no y las preferencias del creador).

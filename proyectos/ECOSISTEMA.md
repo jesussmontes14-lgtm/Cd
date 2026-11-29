@@ -10,6 +10,11 @@ aquí no van IDs de cuentas, cupones, teléfonos, gasto ni credenciales.
   explícito del creador en el chat.
 - Prompts de imagen/video: siempre completos en inglés.
 
+## Agentes
+- Principal: SIN PENA, INMERS, pauta y contenido de Jesús.
+- **Jhon** (desde 2026-11-29): ecommerce y canal de YouTube Shorts de mini novelas
+  (`proyectos/canal-novelas/`). Misma memoria y skills.
+
 ## Embudo
 1. Anuncio Black November → landing de SIN PENA con oferta real hasta el **30 nov 23:59**.
 2. Anuncio de registro → **webinar gratis cada domingo** (60 min: 0-5 quién soy · 5-30 clase
