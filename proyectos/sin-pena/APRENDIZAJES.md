@@ -15,6 +15,9 @@ La skill `aprender` escribe aquí. Formato:
 - 2026-11-23 · Herramientas: imágenes ultra realistas en Gemini, animación en Google Flow. Quiere minimizar el riesgo en lo que dicen los personajes.
 - 2026-11-22 · Le interesan los formatos de DRAMA narrativo (historia de pareja con caída, transformación y arrepentimiento del otro) además de los formatos de chef. Pide conceptos variados entre sí.
 
+- 2026-12-01 · El reel viral de @jesusmontespmentor es el formato LUCES (skill `luces`): Jesús graba y edita, Claude da ideas y aplica las luces con scripts/video/luces.py. Todos los videos idénticos en formato. Luces sin sonido. Orgánico, empuja a SIN PENA e INMERS.
+- 2026-12-01 · Colores de la luz según el formato: verde/rojo para veredicto (buena vs mala compra); en "bueno para tu [órgano]" se agrupa por color y la luz toma el color del alimento o del grupo.
+
 ## Lecciones confirmadas
 - 2026-11-19 · PÁGINA · El checkout embebido de Hotmart disparaba InitiateCheckout al cargar: Meta optimizó a un evento falso (pagos iniciados > visitas, 0 compras, sin carritos abandonados). Corregido: botones directos al link de pago. · evidencia: fase 1, anuncios A y C.
 

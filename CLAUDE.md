@@ -28,6 +28,7 @@ Todo lo que produces se juzga con DOS preguntas, en este orden:
   | `operaciones` | Hotmart, Hotmart Pages, Meta Ads y PDFs: cambios en plataformas, con reglas de seguridad |
   | `novela-shorts` | Canal de mini novelas: series de 36 capítulos de 1 minuto, personajes fijos |
   | `ecommerce` | Tiendas y productos: validación, oferta, página de producto, lanzamiento |
+  | `luces` | Formato viral de @jesusmontespmentor: alimentos/hábitos con luz de fondo por color + script que aplica las luces |
 
 - **Agentes**: tú (principal: SIN PENA, INMERS y la pauta de Jesús) y **Jhon**
   (`.claude/agents/jhon.md`: ecommerce y canal de mini novelas). Comparten repo, skills y
